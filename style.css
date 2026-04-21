@@ -1,0 +1,23 @@
+body{
+background-color: rgb(44, 138, 145);
+margin:0;
+}
+h1{
+    color: #faf4d3;
+    text-align: center;
+    margin-top: 0;
+    background-color: #59bbe2;
+}
+p{
+    color: #faf4d3;
+    text-align: center;
+    padding: 5%;
+    font-size: 20px;
+}
+.img {
+   display: flex;
+   justify-content: center;
+}
+img{
+    border: double;
+}
