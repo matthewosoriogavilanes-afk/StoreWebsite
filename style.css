@@ -1,5 +1,5 @@
 body{
-background-color: rgb(44, 138, 145);
+background-image: url(https://api.deepai.org/job-view-file/f1fd3347-bf1f-4597-b857-5ebea443e4e3/outputs/output.jpg);
 margin:0;
 }
 h1{
@@ -10,14 +10,21 @@ h1{
 }
 p{
     color: #faf4d3;
-    text-align: center;
-    padding: 5%;
+    text-align: center; 
+    padding: 3%;
     font-size: 20px;
+    background-color: #59bbe2;/* Light Teal */
 }
 .img {
    display: flex;
    justify-content: center;
+   gap: 15px;/* Space between text and image */
 }
 img{
     border: double;
+    border-width: thick;
+    padding: 0.2%;/* Makes the margin more spaced out */
+    margin: 0%;
+    
+   
 }
