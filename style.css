@@ -1,5 +1,5 @@
 body{
-background-image: url(https://api.deepai.org/job-view-file/f1fd3347-bf1f-4597-b857-5ebea443e4e3/outputs/output.jpg);
+background-color: bisque;
 margin:0;
 }
 h1{
@@ -18,13 +18,36 @@ p{
 .img {
    display: flex;
    justify-content: center;
-   gap: 15px;/* Space between text and image */
+   gap: 255px;/* Space between text and image */
 }
 img{
     border: double;
     border-width: thick;
     padding: 0.2%;/* Makes the margin more spaced out */
-    margin: 0%;
+    margin: 5%;
     
    
+}
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #59bbe2;
+    display: flex;
+    justify-content: center;
+    position:sticky;
+    top:0;
+}
+ul li a {
+    display:block;
+    color: #faf4d3;
+    padding:14px 16px;
+    text-decoration: none;
+    
+}
+ul li a:hover{
+    background-color: #DFCD80;
+}
+ul li {
+    float: left;
 }
